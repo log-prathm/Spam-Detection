@@ -1,0 +1,21 @@
+text,label
+" Win Big Today!  Congratulations! You have been selected to receive a cash reward. Claim your prize now by replying immediately.",spam
+" Limited Time Offer  Hurry! Get exclusive access to huge discounts. This deal expires today. Act fast!",spam
+" Urgent Account Notice  Your account has been flagged for unusual activity. Verify your information to avoid suspension.",spam
+" Free Gift Waiting  You are eligible for a free gift card. Confirm your details to receive it instantly.",spam
+" Make Money From Home  Earn easy income working from home. No experience required. Start today!",spam
+" You’re the Lucky Winner  Your email was randomly chosen. Respond now to receive your reward.",spam
+" Final Reminder  This is your last chance to take advantage of this special promotion. Don’t miss out!",spam
+" Exclusive Deal for You  Special offer just for you! Low cost, high value. Sign up now.",spam
+" Act Now  Immediate action required to secure your benefits. Delay may result in loss.",spam
+" Claim Your Reward  A reward is waiting for you. Provide confirmation to claim it today.",spam
+" Team Meeting Tomorrow  Hi everyone, this is a reminder that our team meeting is scheduled for tomorrow at 10 AM.",ham
+" Homework Submission  Please remember to submit your assignment by Friday through the course portal.",ham
+" Project Update  I’ve completed the first draft of the project report. Let me know if you have feedback.",ham
+" Lunch Plans  Are we still on for lunch today after class? Let me know what time works.",ham
+" Weekly Schedule  Attached is the schedule for next week’s activities and deadlines.",ham
+" Library Book Reminder  This is a reminder that your borrowed book is due back next Monday.",ham
+" Study Group  Our study group will meet on Thursday afternoon to prepare for the test.",ham
+" Thank You  Thanks for helping me with the notes yesterday. I really appreciate it.",ham
+" Class Announcement  Tomorrow’s class will start 30 minutes later than usual due to a faculty meeting.",ham
+" Assignment Feedback  I’ve reviewed your assignment and left comments to help you improve.",ham
